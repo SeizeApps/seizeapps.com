@@ -18,6 +18,7 @@ APPS = {
     'roomy': (None, {'hello@seizeapps.com'}, {'www.revenuecat.com'}),
     'readably': (None, {'hello@seizeapps.com'}, {'www.revenuecat.com', 'huggingface.co'}),
     'overbit': (None, {'hello@seizeapps.com'}, {'www.revenuecat.com', 'supabase.com'}),
+    'holobook': (None, {'hello@seizeapps.com'}, {'www.revenuecat.com', 'supabase.com', 'tcgdex.dev'}),
     'yaybo': (None, {'hello@seizeapps.com'}, {'www.revenuecat.com', 'supabase.com', 'elevenlabs.io'}),
 }
 APPLE = {'www.apple.com', 'apple.com', 'support.apple.com', 'reportaproblem.apple.com', 'apps.apple.com'}

@@ -35,7 +35,7 @@ import colorsys, importlib, os, sys
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 HOST = 'https://seizeapps.com/'
-SLUGS = ['cycle', 'tempo', 'readably', 'atino', 'roomy', 'gaminghub', 'overbit']
+SLUGS = ['cycle', 'tempo', 'readably', 'atino', 'roomy', 'gaminghub', 'overbit', 'holobook']
 MIN = 4.5
 
 # ---------------------------------------------------------------- colour maths (WCAG 2.x)
@@ -176,7 +176,7 @@ def rel_base(depth):
 
 def page(app, th, lang, key, title, desc, body, depth, alts):
     u = UI[lang]; root = '../' * depth; base = rel_base(depth); slug = app['slug']
-    icon = f'{root}assets/icons/{app["icon"]}'
+    icon = f'{base}{app["icon"]}' if app['icon'].startswith('media/') else f'{root}assets/icons/{app["icon"]}'
     canon = f'{HOST}{slug}/{key}.html'
     mail = f'<a href="mailto:{app["email"]}">{app["email"]}</a>'
     nav_pages = list(u['pages'])
